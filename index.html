@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101e">
+  <meta name="description" content="Una celebración interactiva para despedir 2026 y dar la bienvenida a 2027 con gratitud, recuerdos y esperanza.">
+  <title>Una noche para recordar · 2026 → 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Una noche para recordar, inicio"><span class="brand-mark">✳</span> UNA NOCHE PARA RECORDAR</a>
+    <div class="top-actions"><span class="date-pill"><span class="live-dot"></span> 31 DIC · 2026</span><button class="sound-button" id="soundToggle" type="button" aria-pressed="false"><span class="sound-icon">♫</span><span id="soundLabel">Activar música</span></button></div>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ESTA NOCHE ES NUESTRA</p>
+        <h1>Lo vivido<br>nos <em>trajo aquí.</em></h1>
+        <p class="hero-lede">Un año de historias, de pequeños milagros y de momentos que merecen quedarse. Hoy brindamos por todo lo que fuimos… y por lo que está por venir.</p>
+        <a class="primary-button" href="#recuerdos">Revive el año <span>↓</span></a>
+        <div class="hero-note"><span class="tiny-stars">✦ ✧ ✦</span> PARA CERRAR UN CAPÍTULO CON EL CORAZÓN LLENO</div>
+      </div>
+      <div class="year-art" aria-label="Ilustración de los años 2026 y 2027, con fuegos artificiales">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">✦</div>
+        <div class="year-number old-year">2026</div><div class="arrow-year">→</div><div class="year-number new-year">2027</div>
+        <div class="art-caption">UN AÑO SE VA <span>·</span> OTRO COMIENZA</div><div class="art-chip">✺ &nbsp; TODO LO BUENO, CONTIGO</div>
+      </div>
+      <a class="scroll-hint" href="#recuerdos" aria-label="Desplazarse hacia los recuerdos">DESLIZA PARA COMENZAR <span>↓</span></a>
+    </section>
+    <section class="memories section-wrap" id="recuerdos">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> DOCE MESES, INFINITAS HISTORIAS</p><h2>Un año en <em>pequeños grandes</em> momentos.</h2></div><p class="section-intro">No hace falta que todo haya sido perfecto. A veces, lo extraordinario vive en las cosas más sencillas.</p></div>
+      <div class="memory-grid">
+        <article class="memory-card card-lilac"><div class="card-top"><span class="card-icon">☀</span><span class="card-index">01 / 04</span></div><p class="card-tag">LOS COMIENZOS</p><h3>Ese primer paso<br>que lo cambió todo.</h3><p>Un sí dicho con ilusión, una puerta que se abrió, un comienzo que no sabías que necesitabas.</p><span class="card-decoration">✳</span></article>
+        <article class="memory-card card-peach"><div class="card-top"><span class="card-icon">♡</span><span class="card-index">02 / 04</span></div><p class="card-tag">LA GENTE NUESTRA</p><h3>Las risas que<br>nos salvaron el día.</h3><p>La sobremesa que se alargó. El abrazo que llegó justo a tiempo. La gente que fue hogar.</p><span class="card-decoration">♡</span></article>
+        <article class="memory-card card-blue"><div class="card-top"><span class="card-icon">✦</span><span class="card-index">03 / 04</span></div><p class="card-tag">LO QUE SUPERAMOS</p><h3>Mira todo lo que<br>pudiste atravesar.</h3><p>Hubo días difíciles, sí. Y aun así, aquí estás: con más fuerza, más ternura, más tú.</p><span class="card-decoration">✧</span></article>
+        <article class="memory-card card-green"><div class="card-top"><span class="card-icon">☘</span><span class="card-index">04 / 04</span></div><p class="card-tag">LAS PEQUEÑAS ALEGRÍAS</p><h3>Lo cotidiano<br>también fue magia.</h3><p>Una canción favorita. Un paseo sin prisa. Eso que parecía pequeño y hoy brilla enorme.</p><span class="card-decoration">❋</span></article>
+      </div>
+      <p class="memory-disclaimer">Estos recuerdos son un punto de partida: los mejores siempre son los tuyos.</p>
+    </section>
+    <section class="interlude"><div class="quote-mark">“</div><blockquote>No tienes que tenerlo todo resuelto.<br><em>Solo seguir avanzando, a tu manera.</em></blockquote><p>UN RECORDATORIO PARA LLEVAR AL AÑO NUEVO</p><div class="quote-stars">✧ &nbsp; ✦ &nbsp; ✧</div></section>
+    <section class="intentions section-wrap" id="brindis">
+      <div class="section-heading intentions-heading"><div><p class="eyebrow"><span></span> UNA PÁGINA EN BLANCO</p><h2>Hola, <em>2027.</em></h2></div><p class="section-intro">No hace falta una lista enorme. Elige una intención pequeña, real y tuya para empezar.</p></div>
+      <div class="intention-box"><div class="intention-symbol">✳</div><div class="intention-content"><p class="card-tag">MI INTENCIÓN PARA EL NUEVO AÑO</p><p class="intention-text" id="intentionText">Este año quiero darme permiso para…</p><label class="sr-only" for="intentionInput">Escribe tu intención para 2027</label><input id="intentionInput" maxlength="100" placeholder="Escribe aquí tu intención…" autocomplete="off"><div class="intention-actions"><button class="text-button" id="saveIntention" type="button">Guardar mi intención <span>↗</span></button><span class="save-status" id="saveStatus" aria-live="polite"></span></div></div><div class="intention-decoration">2027</div></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </section>
+    <section class="finale"><div class="finale-stars" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ⋆ &nbsp; ✦</div><p class="eyebrow"><span></span> A LAS 00:00, PIDE UN DESEO</p><h2>Que lo que viene<br><em>te encuentre brillando.</em></h2><p class="finale-copy">Gracias, 2026. Por lo que trajiste, por lo que enseñaste y por todo lo que aún estamos aprendiendo.</p><button class="wish-button" id="wishButton" type="button"><span>✧</span> Enviar un deseo al cielo</button><p class="wish-result" id="wishResult" aria-live="polite"></p><div class="new-year-signature">FELIZ AÑO NUEVO <span>✳</span> 2027</div></section>
+  </main>
+  <footer><span>HECHO CON GRATITUD, UN AÑO MÁS.</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+  <noscript><p class="noscript">La celebración se disfruta mejor con JavaScript activado; el contenido principal sigue disponible.</p></noscript>
+</body>
+</html>
