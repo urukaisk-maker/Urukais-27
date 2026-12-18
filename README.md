@@ -1,6 +1,6 @@
 # Una noche para recordar · 2026 → 2027
 
-Una experiencia web de celebración, en español, para despedir 2026 y recibir 2027. Incluye una portada editorial, recuerdos positivos, un espacio para escribir una intención, una melodía ambiental generada en el navegador y una celebración con confeti.
+Una experiencia web de celebración, en español, para despedir 2026 y recibir 2027. Incluye una portada con fuegos artificiales, galería de imágenes optimizadas, recuerdos positivos, un espacio para escribir una intención, una melodía ambiental generada en el navegador y una celebración con confeti.
 
 ## Empezar
 
